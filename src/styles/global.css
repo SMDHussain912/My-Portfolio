@@ -1465,13 +1465,3 @@ a {
   .hero { grid-template-columns: minmax(0, 1fr); }
   .hero-aside { width: min(100%, 560px); margin: 34px auto 0; }
 }
-@media (max-width: 650px) {
-  .portrait-gallery { grid-template-columns: minmax(0, 1fr); gap: 18px; }
-  .portrait-image-stage { min-height: 360px; }
-  .portrait-image-stage img { height: 340px; }
-  .portrait-gallery .portrait-card figcaption { padding: 16px 18px 19px; }
-}
-@media (prefers-reduced-motion: reduce) {
-  .portrait-image-stage img { transition: none; }
-  .portrait-gallery .portrait-card:hover .portrait-image-stage img { transform: none; }
-}
