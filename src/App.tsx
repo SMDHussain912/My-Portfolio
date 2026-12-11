@@ -1,6 +1,7 @@
 import { Code2, BriefcaseBusiness, Menu, X } from 'lucide-react'
 import { Link, Outlet } from 'react-router-dom'
 import { useEffect, useState } from 'react'
+import FreelanceShowcase from './components/sections/FreelanceShowcase'
 import './styles/global.css'
 
 export default function App() {
@@ -21,6 +22,7 @@ export default function App() {
     { label: 'Experience', href: '/#experience' },
     { label: 'Projects', href: '/#projects' },
     { label: 'Learning', href: '/#learning' },
+    { label: 'Services', href: '/#freelance-services' },
     { label: 'Contact', href: '/#contact' },
   ]
 
@@ -80,6 +82,7 @@ export default function App() {
       </header>
 
       <Outlet />
+      <FreelanceShowcase />
 
       <footer className="site-footer">
         <span>© 2026 Shaik Mahammad Hussain</span>
