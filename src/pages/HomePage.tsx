@@ -476,30 +476,6 @@ export default function HomePage() {
         <span className="intro-note">WEB · AI · GAMES · SYSTEMS</span>
       </section>
       
-      <section className="portrait-section section-shell" id="portraits" aria-labelledby="portrait-title">
-        <div className="section-heading compact-heading">
-          <span className="section-index">02 / THE PERSON BEHIND THE CODE</span>
-          <h2 id="portrait-title">A little less screen.<br/><span>A little more human.</span></h2>
-          <p>Two sides, one builder — usually somewhere between planning an idea and bringing it to life.</p>
-        </div>
-        <div className="portrait-gallery">
-          <figure className="portrait-card portrait-standing">
-            <div className="portrait-image-stage">
-              <img src="/images/arc-standing.webp" alt="Arc standing with arms crossed" />
-              <span className="portrait-index">01</span>
-            </div>
-            <figcaption><span>01 / STANDING</span><strong>Ready to build.</strong></figcaption>
-          </figure>
-          <figure className="portrait-card portrait-seated">
-            <div className="portrait-image-stage">
-              <img src="/images/arc-seated.webp" alt="Arc seated in a chair" />
-              <span className="portrait-index">02</span>
-            </div>
-            <figcaption><span>02 / SEATED</span><strong>Taking a moment to think.</strong></figcaption>
-          </figure>
-        </div>
-      </section>
-
       <section className="about-section section-shell">
         <div className="section-heading">
           <span className="section-index">A LITTLE ABOUT ME</span>
